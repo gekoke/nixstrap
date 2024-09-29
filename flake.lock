@@ -1,0 +1,48 @@
+{
+  "nodes": {
+    "disko": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1727625949,
+        "narHash": "sha256-Uf1eqPyZqw1qjZ1c30Kyi/i+aSnbihYe4MTuwsUEBVs=",
+        "owner": "~asya",
+        "repo": "nixstrap-disko",
+        "rev": "b86b295ad960121589897e1143cf3eb9156a8d5d",
+        "type": "sourcehut"
+      },
+      "original": {
+        "owner": "~asya",
+        "repo": "nixstrap-disko",
+        "type": "sourcehut"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1727586919,
+        "narHash": "sha256-e/YXG0tO5GWHDS8QQauj8aj4HhXEm602q9swrrlTlKQ=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "2dcd9c55e8914017226f5948ac22c53872a13ee2",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "disko": "disko",
+        "nixpkgs": "nixpkgs"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
